@@ -81,3 +81,37 @@ Unlike generic pixel-estimation or parabolic approximation calculators, the phys
 - `gb_solver.py` — Power & trajectory solver for locked targets
 - `gb_tables.py` — Client-exact trigonometric and mobile physics tables
 - `run_overlay.bat` — Windows launcher script
+
+---
+
+## Private Full Edition (AI-Assisted Suite) — Teaser
+
+> **Note:** This public repository only contains the lightweight **manual-only** trajectory overlay. The **Full AI-Assisted Edition** described below is a **private build** and its source code is not published here.
+
+For those curious about what the full private suite can do beyond manual aiming, it extends the same 1:1 physics engine into a complete autonomous system:
+
+### 1. Autonomous "CPU Hard" Tactical Engine
+- **1:1 Damage & Hitbox Evaluation** — Simulates exact explosion radii, critical hitboxes, multi-hit spread, and terrain destruction to pick the highest-value shot (**Shot 1 / Shot 2 / SS / Dual / Dual+ / Items**).
+- **Zero-Waste Pre-Turn Pre-Aiming** — Pre-selects the optimal shot type and aiming angle *before* your turn starts to save turn delay.
+- **Terrain-Aware Virtual Walk & Uphill Clearing** — Scans every safe walkable stop within the real fuel budget, avoids steep nose-down traps, and climbs uphill slopes to clear blocking craters or unlock high-angle SS shots.
+- **Pro Mobile-Specific Strategies**:
+  - **Turtle**: Dedicated **Sky Bomb** (6/6 vertical apex drop) and **Time Bomb** (precision split-distance) solvers, critical-center micro-refinement, Turn-1 Rush-SS, and **Post-SS Chess Follow-Up** (automatically choosing between an immediate S2+Dual kill or conserving Dual with a fast Shot 1).
+  - **Grub**: Simulates all 4 plasma orbs simultaneously to lock tight 60° convergence arcs, plus automatic terrain dip-detection before allowing a rolling SS.
+  - **Aduka**: Thor-damage-aware Shot 2 & SS optimization with automatic Shot 1 suppression.
+  - **Boomer / Nak / Trico / Lightning / Kalsiddon / etc.**: Full weather-aware (tornado, mirror, wind shift) tactical execution.
+- **Game Mode & Score Intelligence** — Reads live Team Scores and Game Modes (Solo, Score, Tag) to focus low-HP targets in Solo Mode, hunt the weakest enemy at Match Point, and trigger Last-Man-Standing Dual finishers.
+
+### 2. True Background Mode (Zero Input Hijacking)
+- Operates completely in the background without moving your physical mouse cursor or stealing keyboard focus, allowing normal PC multitasking while matches run.
+
+### 3. Automated Lobby & Room Manager
+- **Room Master (RM) Mode**: Automatically creates rooms, selects the target map/settings, monitors player readiness, and starts matches.
+- **Auto-Join Mode**: Scans lobby room cards, joins open matches automatically, readies up, and automatically exits to find a new room if everyone leaves and promotes you to Room Master.
+
+### 4. Live LLM AI Chat Bot & Real-Time Translator
+- Integrates with **Gemini** and **OpenRouter** APIs with a **customizable Persona**.
+- Reads live in-game chat, translates foreign-language messages (Indonesian, English, Brazilian Portuguese, Spanish, etc.), replies naturally in context, and posts occasional human-like reactions to big enemy hits or misses.
+
+### 5. Unattended Watchdog & Auto-Reconnect
+- Monitors client health continuously: if a disconnect or crash occurs, it automatically relaunches the client, logs in, enters the target server, re-attaches the engine, and resumes Background Mode, CPU Hard, and Auto-Room seamlessly.
+
