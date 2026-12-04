@@ -8,7 +8,7 @@ Designed for players who want pure conventional aim assistance: lock an enemy (o
 
 ## Features
 
-- **Real-Time Trajectory Overlay** — Transparent click-through overlay synced directly to the game window and camera scroll.
+- **Real-Time Trajectory Overlay** — Transparent click-through overlay synced directly to the game window and camera scroll, supporting both **Windowed** and **Fullscreen** modes.
 - **Instant Target Lock (`Alt`)** — Tap `Alt` near any enemy tank to lock onto them dynamically (tracks movement automatically), or press `Alt + X` to lock a fixed point on the map.
 - **Exact Green Power-Bar Marker** — Solves the required power for your current aiming angle and highlights the exact charge point on the in-game power bar.
 - **All-Shot Preview (`Alt + A`)** — Toggle simultaneous trajectory previews for **Shot 1**, **Shot 2**, and **SS** so you can compare arcs at a glance.
@@ -40,7 +40,7 @@ Unlike generic pixel-estimation or parabolic approximation calculators, the phys
 
 - Windows (32-bit / 64-bit)
 - Python 3.10+
-- GunBound WC / GitzWC running in **Windowed Mode**
+- GunBound WC / GitzWC running in **Windowed** or **Fullscreen** mode
 
 ---
 
@@ -50,7 +50,7 @@ Unlike generic pixel-estimation or parabolic approximation calculators, the phys
    ```bash
    pip install -r requirements.txt
    ```
-2. Launch GunBound WC / GitzWC in **Windowed Mode**.
+2. Launch GunBound WC / GitzWC (**Windowed** or **Fullscreen** mode).
 3. Run `run_overlay.bat` (**Run as Administrator** so memory reading works reliably).
 4. In the **Process Manager** window, select the game process (`gitzgame.gme` / `gunbound.exe`) and click **Attach / Re-Attach**.
 5. In-game, hover your mouse over an enemy and tap **`Alt`** to lock onto them, aim your angle, and release spacebar at the green power-bar marker.
