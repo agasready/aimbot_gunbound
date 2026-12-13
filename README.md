@@ -1,6 +1,6 @@
 # aimbot_gunbound
 
-A lightweight, **manual-only 1:1 trajectory overlay** for **GunBound WC / GitzWC** (32-bit classic client).
+A lightweight, **manual-only 1:1 trajectory overlay** for **GunBound WC V440 / GitzWC** (32-bit classic client).
 
 Designed for players who want pure conventional aim assistance: lock an enemy (or map point) with `Alt`, read the exact trajectory curve and green power-bar marker, and shoot manually yourself. No auto-fire, no bot automation, and no terrain-clipping shortcuts.
 
